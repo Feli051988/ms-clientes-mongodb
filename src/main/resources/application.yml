@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: ms-clientes-mongodb
+
+
+  mongodb:
+    uri: mongodb://localhost:27017/clientesDB
+
+  data:
+    mongodb:
+      auto-index-creation: true
+
+  jackson:
+    mapper:
+     sort-properties-alphabetically: false
+
+server:
+  port: 9005
+
+  servlet:
+    context-path: /
+
+  endpoint:
+    health:
+      show-details: always
+
+  inf:
+    env:
+      enabled: true
+
